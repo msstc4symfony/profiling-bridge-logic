@@ -19,12 +19,7 @@ Symfony 8.x needs PHP 8.4; on PHP 8.2 and 8.3 Composer installs Symfony 7.4.
 
 ## Installation
 
-The packages are not on Packagist yet, so register their GitHub repositories first:
-
 ```sh
-composer config repositories.msstc4symfony-logic vcs https://github.com/msstc4symfony/logic-bundle
-composer config repositories.msstc4symfony-profiling vcs https://github.com/msstc4symfony/profiling-bundle
-composer config repositories.msstc4symfony-profiling-bridge-logic vcs https://github.com/msstc4symfony/profiling-bridge-logic
 composer require msstc4symfony/profiling-bridge-logic
 ```
 
@@ -72,7 +67,7 @@ and is wired by the bundle.
 
 ## Local development
 
-`composer-ci.json` installs logic-bundle and profiling-bundle from their GitHub repositories.
+`composer-ci.json` installs logic-bundle and profiling-bundle.
 
 ```sh
 make install-ci                        # composer-ci.json profile with every CI tool
